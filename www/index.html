@@ -3,77 +3,203 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AWS Static Website Demo</title>
+    <meta name="description" content="Ayoub NIRI - Software Engineer specializing in Backend Development, AI Engineering, Cloud and DevOps.">
+    <title>Ayoub NIRI | Software Engineer</title>
+
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
     <div class="container">
-        <header class="hero">
-            <h1 class="hero-title">🚀 AWS Static Website</h1>
-            <p class="hero-subtitle">Powered by S3, CloudFront & Terraform</p>
+
+        <header class="navbar">
+            <a href="#" class="logo">AN<span>.</span></a>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#expertise">Expertise</a>
+                <a href="#architecture">Architecture</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button id="themeButton" class="theme-btn">☀️</button>
         </header>
 
-        <main class="content">
-            <section class="features">
-                <div class="feature-card">
-                    <div class="feature-icon">☁️</div>
-                    <h3>S3 Hosting</h3>
-                    <p>Static files served from Amazon S3 bucket with optimized performance</p>
+        <main>
+
+            <section class="hero" id="about">
+                <div class="hero-content">
+                    <span class="availability">
+                        <span class="status-dot"></span>
+                        Open to PFE Opportunities — 2027
+                    </span>
+
+                    <p class="intro">HELLO, I'M</p>
+
+                    <h1>Ayoub <span>NIRI</span></h1>
+
+                    <h2>Software Engineer</h2>
+
+                    <p class="hero-description">
+                        I build reliable software solutions, explore AI engineering
+                        and design scalable cloud architectures.
+                        Passionate about Backend Development, LLMs, Cloud and DevOps.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="https://github.com/ayoubniri78"
+                           target="_blank" rel="noopener noreferrer"
+                           class="btn btn-primary">
+                            GitHub ↗
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/ayoub-niri01/"
+                           target="_blank" rel="noopener noreferrer"
+                           class="btn btn-outline">
+                            LinkedIn ↗
+                        </a>
+                    </div>
+
+                    <div class="location">
+                        📍 Casablanca, Morocco
+                    </div>
                 </div>
-                
-                <div class="feature-card">
-                    <div class="feature-icon">⚡</div>
-                    <h3>CloudFront CDN</h3>
-                    <p>Global content delivery network for lightning-fast load times</p>
-                </div>
-                
-                <div class="feature-card">
-                    <div class="feature-icon">🏗️</div>
-                    <h3>Terraform IaC</h3>
-                    <p>Infrastructure as Code for reliable and repeatable deployments</p>
+
+                <div class="hero-visual">
+                    <div class="code-card">
+                        <div class="code-header">
+                            <span></span><span></span><span></span>
+                            <p>developer.java</p>
+                        </div>
+                        <pre><code>
+<span class="purple">public class</span> <span class="yellow">Developer</span> {
+
+  <span class="purple">String</span> name = <span class="green">"Ayoub NIRI"</span>;
+
+  <span class="purple">String</span> role =
+    <span class="green">"Software Engineer"</span>;
+
+  <span class="purple">String[]</span> interests = {
+    <span class="green">"Backend"</span>,
+    <span class="green">"AI & LLMs"</span>,
+    <span class="green">"Cloud & DevOps"</span>
+  };
+
+  <span class="purple">boolean</span> learning = <span class="yellow">true</span>;
+}
+                        </code></pre>
+                    </div>
                 </div>
             </section>
 
-            <section class="demo-section">
-                <h2>Interactive Demo</h2>
-                <div class="demo-controls">
-                    <button id="colorButton" class="btn btn-primary">Change Theme</button>
-                    <button id="counterButton" class="btn btn-secondary">Click Counter: <span id="counter">0</span></button>
+            <section class="section" id="expertise">
+                <div class="section-heading">
+                    <span>WHAT I DO</span>
+                    <h2>Technical Expertise</h2>
                 </div>
-                
-                <div class="status-indicator">
-                    <div class="status-dot"></div>
-                    <span>Website Status: <span id="status">Active</span></span>
+
+                <div class="features">
+
+                    <article class="feature-card">
+                        <div class="feature-icon">⚙️</div>
+                        <h3>Backend Engineering</h3>
+                        <p>
+                            Designing REST APIs, microservices and scalable
+                            backend architectures using Java, Spring Boot,
+                            Python and Node.js.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon">🧠</div>
+                        <h3>AI & LLM Engineering</h3>
+                        <p>
+                            Exploring RAG architectures, vector databases,
+                            LLM integration and intelligent applications.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon">☁️</div>
+                        <h3>Cloud & DevOps</h3>
+                        <p>
+                            Building cloud infrastructure with AWS,
+                            Terraform, Docker, Kubernetes and CI/CD pipelines.
+                        </p>
+                    </article>
+
                 </div>
             </section>
 
-            <section class="info-section">
-                <h2>Architecture Overview</h2>
+            <section class="section architecture-section" id="architecture">
+                <div class="section-heading">
+                    <span>INFRASTRUCTURE</span>
+                    <h2>Cloud Architecture</h2>
+                    <p>How this portfolio is deployed.</p>
+                </div>
+
                 <div class="architecture">
                     <div class="arch-step">
-                        <span class="step-number">1</span>
-                        <p>User requests website</p>
+                        <span>👨‍💻</span>
+                        <h3>Visitor</h3>
+                        <p>HTTP / HTTPS</p>
                     </div>
+
                     <div class="arch-arrow">→</div>
+
                     <div class="arch-step">
-                        <span class="step-number">2</span>
-                        <p>CloudFront CDN</p>
+                        <span>⚡</span>
+                        <h3>CloudFront</h3>
+                        <p>CDN & Caching</p>
                     </div>
+
                     <div class="arch-arrow">→</div>
+
                     <div class="arch-step">
-                        <span class="step-number">3</span>
-                        <p>S3 Bucket</p>
+                        <span>🪣</span>
+                        <h3>Amazon S3</h3>
+                        <p>Static Hosting</p>
                     </div>
                 </div>
+
+                <div class="tech-stack">
+                    <span>AWS</span>
+                    <span>Terraform</span>
+                    <span>S3</span>
+                    <span>CloudFront</span>
+                    <span>Route 53</span>
+                </div>
             </section>
+
+            <section class="contact-section" id="contact">
+                <span>LET'S CONNECT</span>
+                <h2>Interested in working together?</h2>
+                <p>
+                    I'm always interested in discussing software engineering,
+                    AI and cloud technologies.
+                </p>
+
+                <div class="contact-links">
+                    <a href="https://github.com/ayoubniri78"
+                       target="_blank" rel="noopener noreferrer">
+                        GitHub ↗
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/ayoub-niri01/"
+                       target="_blank" rel="noopener noreferrer">
+                        LinkedIn ↗
+                    </a>
+                </div>
+            </section>
+
         </main>
 
         <footer class="footer">
-            <p>&copy; 2025 AWS Static Website Demo | Built with ❤️ and Terraform</p>
+            <p>© 2026 Ayoub NIRI · Software Engineer</p>
+            <p>Built with ❤️ using AWS & Terraform</p>
         </footer>
+
     </div>
-    
+
     <script src="script.js"></script>
 </body>
 </html>
